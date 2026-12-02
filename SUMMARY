@@ -1,0 +1,1 @@
+Removes the 7-item limit of the Xiaomi Pad launcher dock (hotseats) by raising DeviceConfig.getHotseatMaxCount()/calculateHotseatMaxCount() to 99 in com.miui.home. Tested on Xiaomi Pad 6S Pro (sheng).
